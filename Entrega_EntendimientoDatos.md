@@ -7,8 +7,8 @@
 |aeropuertosCopia| [Link]|
 |proyeccionesCopia|[Link]|
 |vuelosCopia|[Link]|
-|pibCopia|[Link]|
-|divipolaCopia|[Link]|
+|pibCopia|[Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/blob/main/Entendimiento_Datos/EntendimientoDatos-divipola_pib.ipynb)|
+|divipolaCopia|[Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/blob/main/Entendimiento_Datos/EntendimientoDatos-divipola_pib.ipynb)|
 
 
 ## Análisis requeridos o inferidos:
