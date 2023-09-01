@@ -7,3 +7,7 @@ Bienvenido a Proyecto_G3_202314
 |Vladimir Alexander Yirsa|v.yirsa@uniandes.edu.co |
 |Edinson Morales |e.moralesm2@uniandes.edu.co |
 |Juan Sebastián Sánchez López |js.sanchezl12@uniandes.edu.co |
+
+
+Entregas Grupales Proyecto:
+1. Entrega Entendimiento de Datos: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/wiki/Entrega_EntendimientoDatos)
