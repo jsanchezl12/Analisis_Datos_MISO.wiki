@@ -120,7 +120,7 @@ ORDER BY
     total_vuelos_2014 DESC;
 ```
 
-Al igual que el otro analisis tenemos falta de datos por lo cual nos genera unas columnas en null
+Al igual que el otro análisis tenemos falta de datos y falta de consistencia en los datos por lo cual nos genera unas columnas en null
 
 ![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/6b9d5cde-05b9-461e-816e-0a0acd4dcbed)
 
