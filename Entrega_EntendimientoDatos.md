@@ -5,7 +5,7 @@
 |Tabla | Link de archivo|
 |------|----------------|
 |aeropuertosCopia| [Link]|
-|proyeccionesCopia|[Link]|
+|proyeccionesCopia|[Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/blob/main/Entendimiento_Datos/EntendimientoDatos-Proyecciones.ipynb)|
 |vuelosCopia|[Link]|
 |pibCopia|[Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/blob/main/Entendimiento_Datos/EntendimientoDatos-divipola_pib.ipynb)|
 |divipolaCopia|[Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/blob/main/Entendimiento_Datos/EntendimientoDatos-divipola_pib.ipynb)|
