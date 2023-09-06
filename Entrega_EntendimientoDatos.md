@@ -60,8 +60,7 @@ ORDER BY
     `origen`,
     `destino`;
 ```
-![Alt text](image-1.png)
-
+![Alt text](images/pasajeros_departamento_pais.png)
 
 
 #### Análisis 2
