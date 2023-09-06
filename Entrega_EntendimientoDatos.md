@@ -149,12 +149,52 @@ Tablas:
 * Aeropuertos
 * Vuelos
 
-Visualizar el número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales, los aeropuertos se pueden agrupar por departamento, país, etc
+Descripción: Visualizar el número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales, los aeropuertos se pueden agrupar por departamento, país, etc
 
 * Justificación: Es posible realizar este análisis ya que se contiene la información necesaria sobre el número de sillas disponibles, el número de pasajeros transportados, y la relación entre aeropuertos y departamentos. La tabla **Vuelos** proporciona detalles sobre la cantidad de sillas y pasajeros, mientras que la tabla **Aeropuertos** ayuda a relacionar los aeropuertos con sus respectivos departamentos. Por otro lado, el campo trafico permite diferenciar entre vuelos nacionales e internacionales.
 
+Análisis 3:
+
+Tablas:
+* Aeropuertos
+* Vuelos
+
+Descripción: Visualizar la carga transportada (entrante y saliente) en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales, los aeropuertos se pueden agrupar por departamento, país, etc.
+
+* Justificación: Con base en las tablas proporcionadas, es posible realizar este análisis. La tabla **Vuelos** tiene detalles sobre la carga transportada en el campo carga_bordo, y la tabla **Aeropuertos** permite relacionar los aeropuertos con sus departamentos específicos. El campo trafico en la tabla Vuelos distingue entre vuelos nacionales e internacionales, lo que facilita la clasificación y filtrado de datos según los requisitos del análisis.
+
+Análisis 4:
+
+Tablas:
+* Aeropuertos
+* Vuelos
+
+Descripción: Visualizar la carga desaprovechada en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales, los aeropuertos se pueden agrupar por departamento, país, etc
+
+* Justificación: Basándonos en las tablas proporcionadas, es posible realizar este análisis. La tabla **Vuelos** tiene detalles sobre la carga transportada (carga_bordo) y la carga total ofrecida (carga_ofrecida), lo que nos permite calcular la carga desaprovechada. La tabla **Aeropuertos** permite asociar los vuelos con departamentos específicos. La clasificación entre vuelos nacionales e internacionales se puede lograr con el campo trafico. Todo esto nos facilita la tarea de identificar y visualizar la carga desaprovechada según las especificaciones del análisis.
+
+Análisis 5:
+
+Tablas:
+* Aeropuertos
+* Vuelos
+
+Descripción: Visualizar la información de los aeropuertos que están en centros poblados donde la población de mujeres es mayor a la de hombres, con un PIB, el año de análisis, superior al promedio del Departamento donde está el centro poblado y donde el número de vuelos por mes de un año particular seleccionado está por debajo del promedio nacional ese mismo mes de ese año. 
+
+* Justificación: Es posible realizar este análisis pero se deberían tener en cuenta la siguientes tablas Proyecciones, PIB, vuelos, aeropuertos y divipola, las cuales proveen la información requerida para filtrar, relacionar y visualizar los datos de acuerdo con los criterios establecidos. Sin embargo, es crucial asegurarse de que la integridad y calidad de los datos sean adecuadas para obtener resultados precisos. Se debería hacer filtrado por genero en centros poblados, luego identificar el PIB superior al promedio del departamento, luego determinar el promedio nacional de vuelos por mes. Pero con las tablas que se dan en el tablero brindado faltarían 3 tablas para generar este informe como tal.
+
+Análisis 6:
+
+Tablas:
+* PIB
+* Proyecciones de habitantes por edad y género
+
+Descripción: Visualizar la información de los aeropuertos y/o vuelos en relación a las proyecciones de habitantes por género, edad y pib 
+
+* Justificación: Es posible realizar este análisis. Tenemos datos detallados sobre vuelos y aeropuertos, así como proyecciones de habitantes por género y PIB por departamento. Al combinar estas fuentes de datos, podemos obtener insights sobre cómo la actividad del vuelo se relaciona con factores económicos y demográficos. Sin embargo, es esencial manejar la integración de datos para asegurarse de que las asociaciones entre aeropuertos, departamentos, y datos demográficos/económicos sean correctas. Ademas si se deberian tener en cuenta mas tablas que las nombradas.
 
 3.2 Incluir la síntesis de lo que representa la fila promedio de los datos analizados.
+
 
 3.3 Concluir sobre si es posible integrar las diferentes fuentes cuando se requiere
 
