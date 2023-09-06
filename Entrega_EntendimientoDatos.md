@@ -124,3 +124,39 @@ Al igual que el otro análisis tenemos falta de datos y falta de consistencia en
 
 ![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/6b9d5cde-05b9-461e-816e-0a0acd4dcbed)
 
+3. Conclusión del entendimiento de datos 
+
+3.1. Justificación de si es posible resolver los análisis basados en tableros de control propuestos.
+
+Análisis 1: 
+
+Tablas:
+* Aeropuertos
+* Vuelos
+
+1. Visualizar el número de pasajeros transportados (entrantes y salientes) en un rango de fechas:
+* Justificación: Sí es posible. La tabla **Vuelos** tiene los campos ano, mes, origen, destino, y pasajeros. A través de ano y mes, es posible filtrar y agrupar los registros para obtener el número total de pasajeros transportados en un rango de fechas específico.
+
+2. Visualizar el número de pasajeros transportados (entrantes y salientes) en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales:
+* Justificación: Sí es posible. La tabla **Vuelos** tiene los campos origen y destino, que son las siglas IATA de los aeropuertos de origen y destino respectivamente. Y teniendo en cuenta la columna de trafico la cual nos indica qué vuelos son internacionales y cuáles son nacionales, podríamos filtrar los registros de interés. Ademas podríamos cruzar la información con la tabla **Aeropuertos** para obtener detalles adicionales.
+
+3. Visualizar el número de pasajeros transportados (entrantes y salientes) en un rango de fechas por departamento y país
+* Justificación: Es parcialmente posible. La tabla **Vuelos** proporciona información sobre el aeropuerto de origen y destino, pero la información específica sobre el país no se encuentra entonces no se sabría para el caso de ser vuelos internacionales. Para el análisis por departamento, se necesita cruzar la tabla **Vuelos** con la tabla **Aeropuertos** usando origen/destino y iata para asociar cada vuelo con un departamento específico.
+
+Análisis 2:
+
+Tablas:
+* Aeropuertos
+* Vuelos
+
+Visualizar el número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales, los aeropuertos se pueden agrupar por departamento, país, etc
+
+* Justificación: Es posible realizar este análisis ya que se contiene la información necesaria sobre el número de sillas disponibles, el número de pasajeros transportados, y la relación entre aeropuertos y departamentos. La tabla **Vuelos** proporciona detalles sobre la cantidad de sillas y pasajeros, mientras que la tabla **Aeropuertos** ayuda a relacionar los aeropuertos con sus respectivos departamentos. Por otro lado, el campo trafico permite diferenciar entre vuelos nacionales e internacionales.
+
+
+3.2 Incluir la síntesis de lo que representa la fila promedio de los datos analizados.
+
+3.3 Concluir sobre si es posible integrar las diferentes fuentes cuando se requiere
+
+3.4 Lista de dudas o supuestos
+
