@@ -14,8 +14,55 @@
 ## Análisis requeridos o inferidos:
 #### Análisis 1
 1. Visualizar el número de pasajeros transportados (entrantes y salientes) en un rango de fechas.
+```sql
+SELECT
+    SUM(`vuelosCopia2`.`pasajeros`) AS total_pasajeros
+FROM
+    `ProyectoTransaccional`.`vuelosCopia2`
+WHERE
+    (`vuelosCopia2`.`ano` >= 2004 AND `vuelosCopia2`.`mes` >= 1)
+    AND
+    (`vuelosCopia2`.`ano` <= 2018 AND `vuelosCopia2`.`mes` <= 12);
+```
+
+![Alt text](images/total_pasajeros.png)
+
 2. Visualizar el número de pasajeros transportados (entrantes y salientes) en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales.
+```sql
+SELECT
+    SUM(vc2.`pasajeros`) AS total_pasajeros
+FROM `ProyectoTransaccional`.`vuelosCopia2` vc2
+WHERE
+    ((vc2.`ano` >= 2004 and vc2.mes >= 1) AND (vc2.`ano` <= 2018 and vc2.mes <=12))  -- Rango de años
+    AND (vc2.`trafico` = 'N' OR vc2.`origen` NOT IN (
+        SELECT LOWER(`iata`)
+        FROM `ProyectoTransaccional`.`aeropuertosCopia`
+        WHERE `iata` IS NOT NULL AND `iata` != ''
+        GROUP BY `iata`
+    ))
+```
+![Alt text](images/total_pasajeros_nacionales.png)
+
 3. Visualizar el número de pasajeros transportados (entrantes y salientes) en un rango de fechas por departamento y país
+```sql
+SELECT
+    `origen`,
+    `destino`,
+    SUM(`pasajeros`) AS total_pasajeros
+FROM
+    `ProyectoTransaccional`.`vuelosCopia2`
+WHERE
+    (`ano` >= 2004 and `mes`>=1) AND (`ano` <= 2004 and `mes`<=12) 
+GROUP BY
+    `origen`,
+    `destino`
+ORDER BY
+    `origen`,
+    `destino`;
+```
+![Alt text](image-1.png)
+
+
 
 #### Análisis 2
 Visualizar el número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales, los aeropuertos se pueden agrupar por departamento, país, etc
