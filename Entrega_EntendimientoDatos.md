@@ -83,6 +83,16 @@ Descripción: Visualizar la información de los aeropuertos y/o vuelos en relaci
 
 3.2 Incluir la síntesis de lo que representa la fila promedio de los datos analizados.
 
+* Tabla Aeropuertos: Esta fila promedio proporciona la información de los aeropuertos que se encuentra ubicados en todos y cada uno de los departamentos de Colombia, también entrega información geográfica (Lat,Lon) y la cantidad de vuelos que se hacen por cada uno de los aeropuertos durante un rango de fechas determinado.
+
+* Tabla Proyecciones: Esta fila promedio proporcionaría información generalizada de las proyecciones en términos de género a lo largo de todos los departamentos y años.
+
+* Tabla Vuelos: Esta fila promedio proporcionaría información general de la actividad promedio de vuelos, la capacidad y el tráfico en un mes típico dentro del rango de años del conjunto de datos.
+
+* Tabla Divipola: Esta fila promedio proporcionaría información  generalizada de los centros poblados en términos de ubicación y categorización.
+
+* Tabla PIB: Esta fila promedio proporcionaría una visión generalizada del PIB de los departamentos de Colombia para cada año, el cual nos brindaría una idea del "tamaño" económico típico de un departamento en un año dado.
+
 
 
 NOTA: Las conclusiones, lista de dudas o supuestos de cada fuente de datos se encuentran en el notebook correspondiente.
