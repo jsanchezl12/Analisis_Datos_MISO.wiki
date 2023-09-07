@@ -197,7 +197,7 @@ Tablas:
 
 Descripción: Visualizar el número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a aeropuertos en Colombia o entre aeropuertos nacionales, los aeropuertos se pueden agrupar por departamento, país, etc
 
-* Justificación: Es posible realizar este análisis ya que se contiene la información necesaria sobre el número de sillas disponibles, el número de pasajeros transportados, y la relación entre aeropuertos y departamentos. La tabla **Vuelos** proporciona detalles sobre la cantidad de sillas y pasajeros, mientras que la tabla **Aeropuertos** ayuda a relacionar los aeropuertos con sus respectivos departamentos. Por otro lado, el campo trafico permite diferenciar entre vuelos nacionales e internacionales.
+* Justificación: Es posible realizar este análisis ya que se contiene la información necesaria sobre el número de sillas disponibles, el número de pasajeros transportados, y la relación entre aeropuertos y departamentos. La tabla **Vuelos** proporciona detalles sobre la cantidad de sillas y pasajeros, mientras que la tabla **Aeropuertos** ayuda a relacionar los aeropuertos con sus respectivos departamentos. Siempre y cuando solo se realice ese análisis con aeropuertos nacionales.
 
 Análisis 3:
 
