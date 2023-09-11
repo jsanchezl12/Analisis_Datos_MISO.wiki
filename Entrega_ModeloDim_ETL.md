@@ -26,4 +26,6 @@ Basado en la siguiente pagina: [infraestructuravisible](https://www.infraestruct
 * Es la tabla central que contiene las medidas o hechos que queremos analizar. Estas medidas se toman en el contexto de las dimensiones mencionadas anteriormente.
 * Justificación: Esta tabla es esencial para el modelo, ya que captura la información cuantitativa que el negocio desea analizar. Al relacionarla con las dimensiones anteriores, se permite responder preguntas como "¿Cuántos pasajeros se transportaron desde el aeropuerto X en enero de 2023?" o "¿Cuál fue la carga total transportada por la empresa Y en el departamento Z durante 2023?".
 
+2. Diseño del proceso ETL: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/blob/main/Entrega_ModeloDim_ETL/Disen%CC%83oETLIVISIBLE.xlsx)
+
 
