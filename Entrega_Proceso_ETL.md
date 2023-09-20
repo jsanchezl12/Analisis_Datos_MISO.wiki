@@ -2,9 +2,9 @@
 
 Diseño Plan ETL: [Link](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EbP9Y6SfHxFIolYQH4sXpCYBNHm8sSjRMOdrj7EF8gtr-w?e=LUv2PC)
 
-# Tablas MiniDimensionAeropuertos y TipoVuelos
-https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/tree/main/Entrega_Proceso_ETL
+Notebooks Ejecutados: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/tree/main/Entrega_Proceso_ETL)
 
+# Tablas MiniDimensionAeropuertos y TipoVuelos
 
 Muestra de las tablas:
 
