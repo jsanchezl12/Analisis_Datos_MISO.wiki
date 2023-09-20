@@ -20,8 +20,9 @@ Muestra de las tablas:
 
 ## HechoHistoriaCambios
 
-![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/702246f6-3a40-414c-9eaa-c5b5a523dff1)
-![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/e0e37a66-0574-4134-8da7-233c8d95238d)
+![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/93203996-d543-47fd-9676-75f0f377d76d)
+
+![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/de1d449e-68d6-458e-a602-b54b73d596bf)
 
 
 ## GeografiaConDemografia
