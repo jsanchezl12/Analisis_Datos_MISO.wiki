@@ -4,6 +4,10 @@ Diseño del proceso ETL: [Link](https://uniandes-my.sharepoint.com/:x:/g/persona
 
 Implementación del proceso ETL - Notebooks Ejecutados: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/tree/main/Entrega_Proceso_ETL)
 
+# Fecha
+![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98792247/f3d67418-d623-4457-854d-336b0be89f16)
+![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98792247/b0f2d10b-ce1f-4564-9c54-2f87b202269b)
+
 # Tablas MiniDimensionAeropuertos y TipoVuelos
 
 Muestra de las tablas:
