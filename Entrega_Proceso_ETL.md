@@ -42,3 +42,6 @@ Implementación del proceso ETL - Notebooks Ejecutados: [Link](https://github.co
 <img width="857" alt="Captura de pantalla 2023-09-20 a la(s) 9 11 44 p m" src="https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99101760/41fa566f-cd76-403e-af1a-69b22069cc85">
 
 ## HechoVuelos
+<img width="1021" alt="Captura de pantalla 2023-09-20 a la(s) 9 13 41 p m" src="https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99101760/50d12afb-815a-49d4-9adf-2d8e6143c3ca"> <br>
+<img width="1029" alt="Captura de pantalla 2023-09-20 a la(s) 9 14 08 p m" src="https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99101760/31606ad3-a21f-4cae-bbd0-33796221050e">
+
