@@ -15,6 +15,10 @@ Muestra de las tablas:
 ![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99555349/9ce44beb-fba0-495d-9bf2-bc95842a779b)
 ![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99555349/5bd632bf-f338-4ef7-8f23-c75c19d44097)
 
+## Trafico
+![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98792247/b2faa78b-ac55-4455-b01b-b8e849f2200a)
+![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98792247/d91f1b26-d7ab-448a-94af-82c18b0b70be)
+
 ## TipoVuelos
 
 ![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99555349/c64ff61c-b6f0-48e5-94a2-e57c6b1b11f9)
