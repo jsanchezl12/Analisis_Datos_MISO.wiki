@@ -5,7 +5,7 @@
 | Cambios y actualizaciones en aeropuertos de Colombia| Análisis 1: <br> a. Identificar los aeropuertos con el mayor número de cambios registrados en un rango de fechas. <br> b. Visualizar la duración promedio de los cambios en los aeropuertos (tiempo entre fechaInicio y fechaFinal). <br> c. Identificar qué aeropuertos han tenido cambios más recientes. <br> d. Comparar el número de vuelos de origen en aeropuertos con mayor número de cambios vs aeropuertos con menor número de cambios. | Tablero de control | Actualizaciones, modificaciones y cambios en la infraestructura de los aeropuertos de Colombia. | Aeropuertos, HechoHistoriaCambios, MiniDimensionAeropuerto.|
 ||||||
 
-Mockup 1 - Cambios y Actualizaciones de Aeropeurtos:
+Mockup 1 - Cambios y Actualizaciones de Aeropuertos:
 
 ![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/82595a29-f7a6-4729-bb8e-6554f00639e9)
 
@@ -28,3 +28,7 @@ ORDER BY Numero_Cambios DESC;
 ```
 
 Tablero 1 - lookerstudio: [Link](https://lookerstudio.google.com/reporting/77d1eacf-0792-4c52-a080-6cce84aa73f4)
+
+Mockup 2 -  Historia de Vuelos:
+
+![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/5b3c8e04-04b4-4c83-b77a-4842303251ea)
