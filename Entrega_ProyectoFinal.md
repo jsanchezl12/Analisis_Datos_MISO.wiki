@@ -27,4 +27,4 @@ GROUP BY A.sigla, A.nombre, MDA.rangoNumeroVuelosOrigen, HC.cambios, HC.fechaFin
 ORDER BY Numero_Cambios DESC;
 ```
 
-Tablero - Mockup 1: [Link](https://lookerstudio.google.com/reporting/77d1eacf-0792-4c52-a080-6cce84aa73f4)
+Tablero 1 - lookerstudio: [Link](https://lookerstudio.google.com/reporting/77d1eacf-0792-4c52-a080-6cce84aa73f4)
