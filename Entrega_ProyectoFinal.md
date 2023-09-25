@@ -50,3 +50,4 @@ left JOIN
 left JOIN
     Proyecto_G3_202314.Fecha AS F ON H.idFecha = F.idFecha
 ```
+Tablero 2- lookerstudio: [Link](https://lookerstudio.google.com/reporting/c380fe12-cfb9-4049-8eca-73596864ebbc)
