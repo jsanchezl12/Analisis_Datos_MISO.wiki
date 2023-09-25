@@ -31,10 +31,12 @@ Tablero 1 - lookerstudio: [Link](https://lookerstudio.google.com/reporting/77d1e
 
 Mockup 2 -  Historia de Vuelos:
 
-![imagen](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/98674577/5b3c8e04-04b4-4c83-b77a-4842303251ea)
+![imagen](![Tablero de Datos Entrega Grupal](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99555349/291c60f3-a292-4f5c-a1cd-37383807207d)
 
 Consulta de Datos:
 ```sql
+
+
  SELECT  
     G.nombreMunicipio AS NombreMunicipio,
     G.nombreDepartamento AS NombreDepartamento,
