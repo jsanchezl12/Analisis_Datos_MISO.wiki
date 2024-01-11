@@ -2,7 +2,7 @@
 
 Diseño del proceso ETL: [Link](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EbP9Y6SfHxFIolYQH4sXpCYBNHm8sSjRMOdrj7EF8gtr-w?e=LUv2PC)
 
-Implementación del proceso ETL - Notebooks Ejecutados: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/tree/main/Entrega_Proceso_ETL)
+Implementación del proceso ETL - Notebooks Ejecutados: [Link](https://github.com/jsanchezl12/Analisis_Datos_MISO/tree/main/Entrega_Proceso_ETL)
 
 # Muestra de las tablas
 <img width="320" alt="Captura de pantalla 2023-09-20 a la(s) 9 08 12 p m" src="https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/assets/99101760/cdf70d5e-c2b1-46db-8417-ab62d7f4fc82">
