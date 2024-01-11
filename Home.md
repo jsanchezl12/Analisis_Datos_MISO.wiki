@@ -10,7 +10,7 @@ Bienvenido a Proyecto_G3_202314
 
 
 Entregas Grupales Proyecto:
-1. Entrega Entendimiento de Datos: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/wiki/Entrega_EntendimientoDatos)
-2. Entrega Modelo Dimensional y Diseño de ETL: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/wiki/Entrega_ModeloDim_ETL)
-3. Entrega Proceso ETL: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/wiki/Entrega_Proceso_ETL)
-4. Terminación, comunicación y evaluación del proyecto final: [Link](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G3_202314/wiki/Entrega_ProyectoFinal)
+1. Entrega Entendimiento de Datos: [Link](https://github.com/jsanchezl12/Analisis_Datos_MISO/wiki/Entrega_EntendimientoDatos)
+2. Entrega Modelo Dimensional y Diseño de ETL: [Link](https://github.com/jsanchezl12/Analisis_Datos_MISO/wiki/Entrega_ModeloDim_ETL)
+3. Entrega Proceso ETL: [Link](https://github.com/jsanchezl12/Analisis_Datos_MISO/wiki/Entrega_Proceso_ETL)
+4. Terminación, comunicación y evaluación del proyecto final: [Link](https://github.com/jsanchezl12/Analisis_Datos_MISO/wiki/Entrega_ProyectoFinal)
